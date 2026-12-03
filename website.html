@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>RKG SUYAMBU | Premium Cattle Feeds, Pure Vaagai Chekku Oils & Agro Mill</title>
+  
+  <meta name="description" content="RKG Suyambu Cattle Feeds & Agro Products - Direct Mill agro-manufacturing of scientific cattle feed pellets, traditional cold-pressed wood-pressed oils, grains, and masalas.">
+  <link rel="icon" type="image/x-icon" href="rkg-logo.ico">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel Decorative, Inter, JetBrains Mono & Authentic Tamil Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Anek+Tamil:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #020617;
+      color: #f8fafc;
+    }
+    .font-cinzel {
+      font-family: 'Cinzel', serif;
+    }
+    .font-tamil {
+      font-family: 'Noto Serif Tamil', 'Anek Tamil', serif;
+    }
+    .hero-bg-gradient {
+      background: radial-gradient(circle at 50% 20%, #1e3a8a 0%, #0a192f 55%, #020617 100%);
+    }
+    .card-navy-glass {
+      background: rgba(10, 25, 47, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(30, 58, 138, 0.5);
+    }
+    .card-navy-glass:hover {
+      border-color: rgba(245, 158, 11, 0.6);
+      transform: translateY(-3px);
+      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.5), 0 0 20px rgba(30, 58, 138, 0.3);
+    }
+    .seal-gold-border {
+      border: 2px solid #f59e0b;
+      box-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+    }
+    .gradient-text-gold {
+      background: linear-gradient(135deg, #fef08a 0%, #f59e0b 50%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    /* =========================================================================
+       AUTHENTIC DUAL-LEAF PALM-LEAF MANUSCRIPT (இரு அடுக்கு ஓலைச்சுவடி ஏடுகள்)
+       Connected with Traditional Palm-Leaf Binding Cords (சுவடிக் கட்டுக்கயிறு)
+       ========================================================================= */
+    .chuvadi-bundle-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    /* Palm Leaf Base Texture & Geometry */
+    .chuvadi-leaf {
+      position: relative;
+      width: 100%;
+      background-color: #c99347;
+      background-image: 
+        /* Organic horizontal leaf veins & fine parallel fibers */
+        repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(50, 20, 4, 0.06) 3px, rgba(50, 20, 4, 0.06) 4px, transparent 5px),
+        /* Subtle natural grain variations lengthwise */
+        repeating-linear-gradient(90deg, transparent, transparent 90px, rgba(0, 0, 0, 0.03) 91px, transparent 95px),
+        /* Burnt edge shading & vintage sun-baked patina */
+        linear-gradient(90deg, rgba(40, 15, 2, 0.35) 0%, rgba(220, 160, 80, 0.1) 4%, transparent 12%, transparent 88%, rgba(220, 160, 80, 0.1) 96%, rgba(40, 15, 2, 0.35) 100%),
+        /* Dried Palmyra Palm Amber-Honey Depth Gradient */
+        linear-gradient(180deg, 
+          #824610 0%, 
+          #c98a39 4%, 
+          #eab364 12%, 
+          #dfa453 30%, 
+          #c98c3b 50%, 
+          #e3ad5d 70%, 
+          #b87928 88%, 
+          #7a3c0a 96%, 
+          #4d2204 100%
+        );
+      border: 2px solid #5a2505;
+      border-radius: 14px;
+      /* Realistic 3D leaf bevel & drop shadow */
+      box-shadow: 
+        0 4px 14px rgba(0, 0, 0, 0.75),
+        0 1px 0 #3b1702,
+        inset 0 2px 2px rgba(255, 245, 205, 0.65),
+        inset 0 -2px 3px rgba(35, 12, 2, 0.75),
+        inset 4px 0 6px rgba(35, 12, 2, 0.4),
+        inset -4px 0 6px rgba(35, 12, 2, 0.4);
+    }
+
+    /* Top Leaf: Sacred Inscription Leaf */
+    .chuvadi-leaf-top {
+      z-index: 20;
+    }
+
+    /* Bottom Leaf: Commentary & Translation Leaf (Slimmer profile) */
+    .chuvadi-leaf-bottom {
+      z-index: 10;
+      background-image: 
+        repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(50, 20, 4, 0.06) 3px, rgba(50, 20, 4, 0.06) 4px, transparent 5px),
+        repeating-linear-gradient(90deg, transparent, transparent 90px, rgba(0, 0, 0, 0.03) 91px, transparent 95px),
+        linear-gradient(90deg, rgba(40, 15, 2, 0.4) 0%, transparent 10%, transparent 90%, rgba(40, 15, 2, 0.4) 100%),
+        linear-gradient(180deg, 
+          #763e0d 0%, 
+          #b97b2f 5%, 
+          #dba254 15%, 
+          #cf9140 45%, 
+          #d99e4f 75%, 
+          #a8691f 90%, 
+          #451d03 100%
+        );
+    }
+
+    /* Punched manuscript cord eyelet hole (பொத்தகம் துளை) */
+    .chuvadi-hole-socket {
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #050201 40%, #1f0b02 70%, #4a1d04 100%);
+      border: 1.5px solid #2e1003;
+      box-shadow: inset 0 2px 5px rgba(0,0,0,0.95), 0 1px 1px rgba(255,245,210,0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .chuvadi-hole-cord-center {
+      width: 7px;
+      height: 7px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #ef4444 0%, #b91c1c 50%, #7f1d1d 100%);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.7);
+      border: 0.5px solid #fecaca;
+    }
+
+    /* Vertical braided binding cord connecting top and bottom leaves */
+    .chuvadi-connecting-cord {
+      position: absolute;
+      width: 6px;
+      background: repeating-linear-gradient(
+        180deg,
+        #ef4444 0px,
+        #b91c1c 3px,
+        #7f1d1d 5px,
+        #dc2626 6px,
+        #b91c1c 8px
+      );
+      box-shadow: 
+        2px 0 5px rgba(0, 0, 0, 0.85),
+        -1px 0 2px rgba(0, 0, 0, 0.5),
+        inset 1px 0 1px rgba(255, 255, 255, 0.4);
+      border-radius: 3px;
+      z-index: 15;
+    }
+
+    .chuvadi-rope-left {
+      left: 17px;
+    }
+    .chuvadi-rope-right {
+      right: 17px;
+    }
+    @media (min-width: 640px) {
+      .chuvadi-rope-left {
+        left: 27px;
+      }
+      .chuvadi-rope-right {
+        right: 27px;
+      }
+    }
+    @media (min-width: 768px) {
+      .chuvadi-rope-left {
+        left: 31px;
+      }
+      .chuvadi-rope-right {
+        right: 31px;
+      }
+    }
+
+    .chuvadi-cord-knot {
+      position: absolute;
+      width: 13px;
+      height: 6px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #f87171 0%, #b91c1c 60%, #7f1d1d 100%);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.85);
+      border: 0.5px solid #fecaca;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* Etched Guidelines on Palm Leaf */
+    .chuvadi-row-track {
+      border-bottom: 1px dashed rgba(80, 35, 6, 0.25);
+      position: relative;
+    }
+
+    /* Traditional Engraved Soot Ink Calligraphy */
+    .chuvadi-ink-sacred {
+      color: #170601;
+      text-shadow: 
+        0 1px 0 rgba(255, 245, 215, 0.65),
+        0 -1px 1px rgba(0, 0, 0, 0.85);
+      letter-spacing: 0.02em;
+    }
+
+    .chuvadi-ink-urai {
+      color: #240b01;
+      text-shadow: 0 1px 0 rgba(255, 245, 215, 0.55);
+    }
+
+    .chuvadi-kural-text {
+      font-size: clamp(0.92rem, 1.4vw, 1.32rem);
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .chuvadi-gold-badge {
+      background: linear-gradient(180deg, #2e0f01 0%, #150500 100%);
+      border: 1.5px solid #c98a39;
+      box-shadow: inset 0 1px 2px rgba(255,255,255,0.2), 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(0.5deg); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-slate-950 bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+
+  <!-- ======================================================================
+       1. TOP CLIENT-FACING HEADER (LARGE RKG SUYAMBU TITLE & CART ONLY)
+       ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-blue-900/60 shadow-2xl transition duration-300">
+    <div class="w-full max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8 min-h-[5.5rem] py-3 flex items-center justify-between">
+      
+      <!-- Left-to-Center: Active RKG Suyambu Brand & Live Firebase Refresh Button -->
+      <button onclick="syncFirebaseDataLive(true)" id="brand-refresh-btn" class="flex items-center gap-3.5 sm:gap-5 group cursor-pointer text-left focus:outline-none py-1" title="Click to refresh and sync live data from Firebase Cloud Database">
+        <div id="brand-logo-ring" class="w-14 h-14 sm:w-18 sm:h-18 lg:w-20 lg:h-20 rounded-full seal-gold-border flex items-center justify-center bg-white overflow-hidden p-0.5 flex-shrink-0 group-hover:scale-105 transition duration-300 shadow-xl">
+          <img id="brand-logo-img" src="rkg_logo_royal_blue_1789124341967.jpg" onerror="this.src='images/official_rkg_suiambu_logo.jpg'" alt="RKG Suyambu" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <div class="font-cinzel font-black tracking-wider text-2xl sm:text-4xl lg:text-5xl text-white group-hover:text-amber-300 transition duration-300 drop-shadow-md">
+            RKG SUYAMBU
+          </div>
+          <div class="text-[11px] sm:text-xs lg:text-sm font-extrabold text-amber-400 tracking-wider sm:tracking-widest uppercase mt-0.5 flex items-center gap-2">
+            <span>Cattle Feeds &amp; Agro Products</span>
+            <span id="header-db-status" class="hidden sm:inline-flex items-center gap-1.5 text-[10px] bg-[#0a192f] text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-500/50 shadow-sm font-mono font-bold">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Firebase DB Active</span>
+            </span>
+          </div>
+        </div>
+      </button>
+
+      <!-- Right: Cart Button Only -->
+      <div class="flex items-center">
+        <button onclick="toggleCartDrawer()" class="px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 text-slate-950 font-black text-xs sm:text-sm uppercase tracking-wider transition shadow-xl hover:shadow-amber-500/30 flex items-center gap-2.5 cursor-pointer transform hover:scale-105">
+          <i data-lucide="shopping-cart" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-950"></i>
+          <span>Cart</span>
+          <span id="cart-count-badge" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-slate-950 text-amber-400 font-black text-xs flex items-center justify-center font-mono shadow-inner">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       2. HERO SECTION: HARMONIOUSLY ALIGNED THIRUKKURAL CHUVADI & RKG EMBLEM
+       ====================================================================== -->
+  <section id="hero" class="hero-bg-gradient py-10 lg:py-16 relative overflow-hidden border-b border-blue-900/60">
+    <div class="w-full max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Left Hero Content: Aligned Chuvadi, Details & Actions -->
+        <div class="lg:col-span-7 space-y-4">
+          
+          <!-- Corridor Tag -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/90 border border-amber-400/40 text-amber-300 text-xs font-extrabold tracking-wide shadow-md">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+            <span>Kongu Agro-Industrial Corridor &bull; 100% Direct From Farmers</span>
+          </div>
+
+          <!-- ================================================================
+               AUTHENTIC DUAL-LEAF PALM-LEAF CHUVADI (இரு அடுக்கு ஓலைச்சுவடி)
+               Connected with Traditional Side Binding Ropes (கட்டுக்கயிறுகள்)
+               ================================================================ -->
+          <div class="chuvadi-bundle-wrapper relative w-full group py-1">
+            
+            <!-- Left Continuous Binding Rope Connecting Top and Bottom Leaves -->
+            <div class="chuvadi-connecting-cord chuvadi-rope-left top-4 bottom-4 pointer-events-none z-15">
+              <div class="chuvadi-cord-knot top-1 sm:top-2"></div>
+              <div class="chuvadi-cord-knot top-1/2 -translate-y-1/2"></div>
+              <div class="chuvadi-cord-knot bottom-1 sm:bottom-2"></div>
+              <!-- Hanging Bottom Tassel -->
+              <div class="absolute -bottom-5 left-1/2 -translate-x-1/2 flex flex-col items-center">
+                <div class="w-2.5 h-2.5 rounded-full bg-red-950 border border-red-700 shadow-md"></div>
+                <div class="w-1.5 h-4 bg-gradient-to-b from-red-800 to-amber-950 rounded-b-full shadow"></div>
+              </div>
+            </div>
+
+            <!-- Right Continuous Binding Rope Connecting Top and Bottom Leaves -->
+            <div class="chuvadi-connecting-cord chuvadi-rope-right top-4 bottom-4 pointer-events-none z-15">
+              <div class="chuvadi-cord-knot top-1 sm:top-2"></div>
+              <div class="chuvadi-cord-knot top-1/2 -translate-y-1/2"></div>
+              <div class="chuvadi-cord-knot bottom-1 sm:bottom-2"></div>
+              <!-- Hanging Bottom Tassel -->
+              <div class="absolute -bottom-5 left-1/2 -translate-x-1/2 flex flex-col items-center">
+                <div class="w-2.5 h-2.5 rounded-full bg-red-950 border border-red-700 shadow-md"></div>
+                <div class="w-1.5 h-4 bg-gradient-to-b from-red-800 to-amber-950 rounded-b-full shadow"></div>
+              </div>
+            </div>
+
+            <!-- 1. FIRST LAYER: TOP PALM LEAF (குறள் எண் மற்றும் திருக்குறள்) -->
+            <div class="chuvadi-leaf chuvadi-leaf-top relative p-3 sm:p-4 md:p-5 transition duration-300 hover:scale-[1.008] shadow-2xl">
+              
+              <!-- Left Cord Hole on Top Leaf -->
+              <div class="absolute left-2.5 sm:left-5 md:left-6 top-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none z-30">
+                <div class="chuvadi-hole-socket">
+                  <div class="chuvadi-hole-cord-center"></div>
+                </div>
+              </div>
+
+              <!-- Right Cord Hole on Top Leaf -->
+              <div class="absolute right-2.5 sm:right-5 md:right-6 top-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none z-30">
+                <div class="chuvadi-hole-socket">
+                  <div class="chuvadi-hole-cord-center"></div>
+                </div>
+              </div>
+
+              <!-- Top Palm Leaf Sacred Content -->
+              <div class="relative z-10 px-8 sm:px-14 md:px-18 lg:px-20 flex flex-col items-center text-center">
+                
+                <!-- Kural Badge -->
+                <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full chuvadi-gold-badge text-amber-300 text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-2 shadow">
+                  <i data-lucide="book-open" class="w-3.5 h-3.5 text-amber-400"></i>
+                  <span>பொருட்பால் &bull; குறள் 619 &bull; 62. ஆள்வினையுடைமை</span>
+                </div>
+
+                <!-- Sacred Thirukkural in Strictly Two Lines, Row-Aligned -->
+                <div class="w-full max-w-lg mx-auto flex flex-col items-center">
+                  <div class="inline-block text-left w-auto max-w-full">
+                    
+                    <!-- Line 1: Exactly 4 Words -->
+                    <div class="chuvadi-row-track pb-1 pt-0.5">
+                      <div class="font-tamil chuvadi-ink-sacred font-black chuvadi-kural-text leading-tight">
+                        தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்
+                      </div>
+                    </div>
+
+                    <!-- Line 2: Exactly 3 Words -->
+                    <div class="chuvadi-row-track pb-1 pt-1">
+                      <div class="font-tamil chuvadi-ink-sacred font-black chuvadi-kural-text leading-tight">
+                        மெய்வருத்தக் கூலி தரும்.
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Vertical Gap Between Leaves Showing Connecting Ropes -->
+            <div class="h-3 sm:h-4"></div>
+
+            <!-- 2. SECOND LAYER: BOTTOM PALM LEAF (பொருளுரை விளக்கம் - உரை மற்றும் ஆங்கில வடிவம்) -->
+            <div class="chuvadi-leaf chuvadi-leaf-bottom relative p-3 sm:p-4 md:p-5 transition duration-300 hover:scale-[1.008] shadow-xl">
+              
+              <!-- Left Cord Hole on Bottom Leaf -->
+              <div class="absolute left-2.5 sm:left-5 md:left-6 top-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none z-30">
+                <div class="chuvadi-hole-socket">
+                  <div class="chuvadi-hole-cord-center"></div>
+                </div>
+              </div>
+
+              <!-- Right Cord Hole on Bottom Leaf -->
+              <div class="absolute right-2.5 sm:right-5 md:right-6 top-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none z-30">
+                <div class="chuvadi-hole-socket">
+                  <div class="chuvadi-hole-cord-center"></div>
+                </div>
+              </div>
+
+              <!-- Commentary & Meaning Content on Bottom Leaf -->
+              <div class="relative z-10 px-8 sm:px-14 md:px-18 lg:px-20 flex flex-col items-center text-center space-y-1.5 sm:space-y-2">
+                
+                <!-- Meaning Badge -->
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full chuvadi-gold-badge text-amber-300 text-[9px] sm:text-[11px] font-bold tracking-wider shadow">
+                  <i data-lucide="feather" class="w-3 h-3 text-amber-400"></i>
+                  <span>உரை விளக்கம் &bull; Sacred Meaning</span>
+                </div>
+
+                <!-- Kalaignar Karunanidhi Urai -->
+                <div class="max-w-xl mx-auto space-y-0.5">
+                  <p class="font-tamil chuvadi-ink-urai text-xs sm:text-sm lg:text-[14px] font-bold leading-relaxed italic">
+                    "கடவுளே என்று கூவி அழைப்பதால் நடக்காத காரியம் ஒருவர் முயற்சியுடன் உழைக்கும்போது அந்த உழைப்புக் கேற்ற வெற்றியைத் தரும்."
+                  </p>
+                  <div class="text-[10px] sm:text-xs font-black text-[#381402] font-tamil tracking-wider uppercase">
+                    — கலைஞர் மு. கருணாநிதி உரை
+                  </div>
+                </div>
+
+                <!-- English Translation -->
+                <div class="text-[10px] sm:text-xs text-[#451802] font-semibold italic pt-1 border-t border-[#6e3208]/30 max-w-lg mx-auto">
+                  "Though fate should ordain failure, honest hard work yields its own worthy reward."
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Quick Action Direct Links: Products, Official WhatsApp, Official Instagram, Google Maps -->
+          <div class="pt-3 flex flex-wrap items-center gap-3">
+            
+            <!-- Explore Products -->
+            <a href="#products" class="px-5 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider transition shadow-lg hover:shadow-amber-500/30 flex items-center gap-2 cursor-pointer transform hover:scale-[1.03]">
+              <i data-lucide="package-search" class="w-4 h-4"></i>
+              <span>Explore Products</span>
+            </a>
+
+            <!-- Official WhatsApp Button -->
+            <a id="topbar-wa-btn" href="https://wa.me/919442524147?text=Hello%20RKG%20Suyambu!%20I%20would%20like%20to%20place%20an%20order." target="_blank" class="company-wa-link px-5 py-3 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-black text-xs transition flex items-center gap-2.5 shadow-lg hover:shadow-[#25D366]/40 cursor-pointer transform hover:scale-[1.03]">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741 1.014 1.01-3.649-.235-.374a9.86 9.86 0 01-1.51-5.26c0-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.887-9.889 9.887m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662a11.835 11.835 0 005.709 1.472h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <!-- Official Instagram Button -->
+            <a href="https://www.instagram.com/rkgsuyambu/" target="_blank" class="px-5 py-3 rounded-xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-95 text-white font-black text-xs transition flex items-center gap-2.5 shadow-lg hover:shadow-pink-500/30 cursor-pointer transform hover:scale-[1.03]">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <!-- Official Google Maps Button (Direct Navigation) -->
+            <a href="https://www.google.com/maps/search/?api=1&query=11.1085,77.3411" target="_blank" class="px-5 py-3 rounded-xl bg-[#1a73e8] hover:bg-[#1557b0] text-white font-black text-xs transition flex items-center gap-2.5 shadow-lg hover:shadow-blue-500/30 cursor-pointer transform hover:scale-[1.03]">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7.13 11.53 7.43 11.8a.75.75 0 001.14 0c.3-.27 7.43-6.55 7.43-11.8 0-4.42-3.58-8-8-8zm0 11.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"/>
+              </svg>
+              <span>Google Maps</span>
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- ================================================================
+             RIGHT HERO VISUAL: PROMINENT OFFICIAL EMBLEM (STANDALONE LOGO)
+             ================================================================ -->
+        <div class="lg:col-span-5 flex justify-center items-center py-4">
+          <div class="relative group animate-float-slow">
+            
+            <!-- Ambient Golden & Royal Blue Glow Pulse -->
+            <div class="absolute -inset-6 rounded-full bg-gradient-to-r from-amber-500/35 via-blue-600/40 to-amber-400/35 blur-3xl opacity-80 group-hover:opacity-100 transition duration-700 animate-pulse"></div>
+            
+            <!-- Outer Golden Decorative Bevel Ring (Enlarged Standalone Emblem) -->
+            <div class="relative w-72 h-72 sm:w-88 sm:h-88 lg:w-[420px] lg:h-[420px] xl:w-[460px] xl:h-[460px] rounded-full p-3 sm:p-4 bg-gradient-to-tr from-amber-600 via-amber-300 to-amber-700 shadow-[0_0_60px_rgba(245,158,11,0.55)] flex items-center justify-center">
+              
+              <!-- Inner Deep Navy Border Ring -->
+              <div class="w-full h-full rounded-full p-2 sm:p-3 bg-gradient-to-b from-[#020617] via-[#0a192f] to-[#020617] border-2 border-amber-400/80 flex items-center justify-center overflow-hidden shadow-inner">
+                
+                <!-- Perfectly Circle-Cropped Official Royal Blue Seal Emblem -->
+                <img src="rkg_logo_royal_blue_1789124341967.jpg" 
+                     onerror="this.src='images/official_rkg_suiambu_logo.jpg'" 
+                     alt="RKG Suyambu Royal Blue Official Seal" 
+                     class="w-full h-full object-cover rounded-full transform group-hover:scale-105 transition duration-500 shadow-2xl">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       3. CATEGORY SELECTOR & SEARCH BAR
+       ====================================================================== -->
+  <section class="bg-slate-950 border-b border-blue-900/60 sticky top-[5.5rem] z-30 py-3.5 backdrop-blur-md">
+    <div class="w-full max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-3">
+        
+        <!-- Category Pill Buttons -->
+        <div class="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0 scrollbar-none" id="category-pills">
+          <button onclick="filterCategory('ALL', this)" class="cat-pill active px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider bg-amber-500 text-slate-950 transition shadow-md whitespace-nowrap cursor-pointer">
+            All Products
+          </button>
+          <button onclick="filterCategory('FEEDS', this)" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0a192f] text-slate-300 hover:text-white border border-blue-900 transition whitespace-nowrap cursor-pointer">
+            Cattle Feeds
+          </button>
+          <button onclick="filterCategory('OILS', this)" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0a192f] text-slate-300 hover:text-white border border-blue-900 transition whitespace-nowrap cursor-pointer">
+            Vaagai Chekku Oils
+          </button>
+          <button onclick="filterCategory('GRAINS_RICE', this)" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0a192f] text-slate-300 hover:text-white border border-blue-900 transition whitespace-nowrap cursor-pointer">
+            Grains &amp; Rice
+          </button>
+          <button onclick="filterCategory('MASALA', this)" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#0a192f] text-slate-300 hover:text-white border border-blue-900 transition whitespace-nowrap cursor-pointer">
+            Masala Powders
+          </button>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full md:w-72">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input type="text" id="product-search" oninput="searchProducts(this.value)" placeholder="Search products, feeds, oils..." class="w-full bg-[#0a192f] border border-blue-900 rounded-xl pl-9 pr-4 py-2 text-xs text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       4. PRODUCTS GRID (DYNAMICALLY RENDERED BY WEBSITE.JS)
+       ====================================================================== -->
+  <section id="products" class="py-12 bg-slate-950 text-white flex-1">
+    <div class="w-full max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 pb-4 border-b border-blue-900/60 gap-3">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-amber-400">Direct From Mill Catalog</span>
+          <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white mt-1">
+            Available Inventory &amp; Live Mill Rates
+          </h2>
+        </div>
+        <div class="text-xs text-blue-200/70 font-mono">
+          <span id="products-count-label">Loading products...</span>
+        </div>
+      </div>
+
+      <!-- Main Products Grid Container -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by website.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       5. FACTORY LOCATION & DIRECT INQUIRY DESK
+       ====================================================================== -->
+  <section id="location-inquiry" class="py-16 bg-[#0a192f] border-t border-blue-900/60 text-white">
+    <div class="w-full max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left: Mill Address & Connectivity Links -->
+        <div class="lg:col-span-6 space-y-4">
+          <span class="text-xs font-black uppercase tracking-widest text-amber-400 bg-amber-950/80 border border-amber-500/40 px-3 py-1 rounded-full">
+            Direct Mill Dispatch &bull; Wholesale &bull; Retail
+          </span>
+
+          <h3 class="text-2xl sm:text-3xl font-black text-white">
+            RKG Suyambu Cattle Feeds &amp; Agro Manufacturing Mill
+          </h3>
+
+          <p class="text-xs sm:text-sm text-blue-100/80 leading-relaxed">
+            Leading manufacturer and supplier of scientifically formulated cattle feeds, natural Vaagai cold-pressed cooking oils, and farm-fresh agro essentials across Tamil Nadu and South India.
+          </p>
+
+          <div class="space-y-2 pt-2 text-xs text-slate-300">
+            <div class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5"></i>
+              <div>
+                <span class="font-bold text-white">Factory &amp; Mill Address:</span><br>
+                <span id="company-address-display">SF No. 142/2, Main Road, Erode-Tirupur Agro Industrial Corridor, Tamil Nadu 638056.</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-white">Sales &amp; Dispatch Line:</span> <span id="company-phone-display" class="font-mono text-emerald-400 font-bold">+91 94425 24147</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-blue-400 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-white">Official Email:</span> <span id="company-email-display" class="text-blue-300">contact@rkgsuyambu.com</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official Google Maps, WhatsApp & Instagram Action Buttons -->
+          <div class="pt-3 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=11.1085,77.3411" target="_blank"
+               class="px-4 py-2.5 rounded-xl bg-[#1a73e8] hover:bg-[#1557b0] text-white font-black text-xs transition flex items-center gap-2 shadow-md cursor-pointer transform hover:scale-105">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7.13 11.53 7.43 11.8a.75.75 0 001.14 0c.3-.27 7.43-6.55 7.43-11.8 0-4.42-3.58-8-8-8zm0 11.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"/>
+              </svg>
+              <span>Google Maps</span>
+            </a>
+
+            <a id="contact-wa-btn" class="company-wa-link px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs transition flex items-center gap-2 shadow-md cursor-pointer transform hover:scale-105"
+               href="https://wa.me/919442524147?text=Hello%20RKG%20Suyambu!%20I%20want%20to%20inquire%20about%20cattle%20feed%20and%20oils." target="_blank">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741 1.014 1.01-3.649-.235-.374a9.86 9.86 0 01-1.51-5.26c0-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.887-9.889 9.887m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662a11.835 11.835 0 005.709 1.472h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a href="https://www.instagram.com/rkgsuyambu/" target="_blank"
+               class="px-4 py-2.5 rounded-xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-95 text-white font-bold text-xs transition flex items-center gap-2 shadow-md cursor-pointer transform hover:scale-105">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right: Submit Inquiry Form -->
+        <div class="lg:col-span-6">
+          <div class="bg-[#07162c] p-6 sm:p-8 rounded-3xl border border-amber-400/40 shadow-2xl space-y-4">
+            <div>
+              <span class="inline-block text-xs font-black uppercase tracking-widest text-amber-400 bg-amber-950/80 border border-amber-500/40 px-3 py-1 rounded-full mb-2">
+                Client Inquiry Desk
+              </span>
+              <h3 class="text-xl font-black text-white">Submit Direct Mill Inquiry</h3>
+              <p class="text-xs text-blue-200/80 mt-1">
+                Enter your details below to instantly forward your inquiry to our WhatsApp dispatch desk.
+              </p>
+            </div>
+
+            <form id="footer-inquiry-form" onsubmit="submitFooterInquiryToWhatsApp(event)" class="space-y-3 text-xs">
+              <div>
+                <label class="block text-slate-300 font-bold mb-1">Your Full Name *</label>
+                <input type="text" id="inq-fullname" required placeholder="e.g. S. Murugesan / Dairy Farmer / Dealer"
+                       class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3.5 py-2.5 text-white focus:outline-none focus:ring-2 focus:ring-amber-400">
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-slate-300 font-bold mb-1">Mobile Number *</label>
+                  <input type="tel" id="inq-phone" required placeholder="94425 XXXXX"
+                         class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3.5 py-2.5 text-white font-mono focus:outline-none focus:ring-2 focus:ring-amber-400">
+                </div>
+
+                <div>
+                  <label class="block text-slate-300 font-bold mb-1">Inquiry Category</label>
+                  <select id="inq-purpose" class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3.5 py-2.5 text-white focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <option value="Dairy Cattle Feed Order">Dairy Cattle Feed Order</option>
+                    <option value="Vaagai Chekku Oil Order">Vaagai Chekku Oil Order</option>
+                    <option value="Wholesale Dealership">Wholesale Dealership</option>
+                    <option value="Organic Millets &amp; Rice">Organic Millets &amp; Rice</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-slate-300 font-bold mb-1">Requirement / Delivery Destination</label>
+                <textarea id="inq-message" rows="2" placeholder="Required bags/litres, destination town..."
+                          class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3.5 py-2.5 text-white focus:outline-none focus:ring-2 focus:ring-amber-400"></textarea>
+              </div>
+
+              <div class="flex items-center gap-3 pt-1">
+                <button type="submit" class="flex-1 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider transition shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Submit to WhatsApp Desk</span>
+                </button>
+
+                <button type="button" onclick="promptCancelFooterInquiry()" class="px-4 py-3 rounded-xl bg-slate-800 hover:bg-rose-900/60 text-slate-300 hover:text-rose-200 border border-slate-700 font-bold text-xs transition cursor-pointer">
+                  Cancel
+                </button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       6. MULTI-ITEM WHATSAPP INQUIRY CART DRAWER
+       ====================================================================== -->
+  <div id="cart-drawer-backdrop" onclick="toggleCartDrawer(false)" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm transition-opacity duration-300"></div>
+
+  <div id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-[#07162c] text-white shadow-2xl border-l border-blue-800/80 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between">
+    
+    <!-- Drawer Header -->
+    <div class="p-5 border-b border-blue-900 flex items-center justify-between bg-slate-950/90">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-amber-400"></i>
+        <h3 class="font-cinzel font-black text-base text-white tracking-wide">Multi-Item Order Cart</h3>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="p-2 rounded-xl text-slate-400 hover:text-white hover:bg-slate-900 transition cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Items List Container -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3.5">
+      <!-- Injected dynamically by website.js -->
+    </div>
+
+    <!-- Drawer Footer Checkout -->
+    <div class="p-5 border-t border-blue-900 bg-slate-950/95 space-y-3">
+      
+      <!-- Subtotal -->
+      <div class="flex justify-between items-center text-xs">
+        <span class="text-slate-300 font-medium">Estimated Subtotal:</span>
+        <span class="font-mono font-black text-amber-400 text-base" id="cart-subtotal-val">₹0</span>
+      </div>
+
+      <!-- Customer Checkout Details -->
+      <div class="space-y-2 text-xs">
+        <input type="text" id="cart-customer-name" placeholder="Your Name *" class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3 py-2 text-white focus:outline-none focus:ring-1 focus:ring-amber-400">
+        <input type="tel" id="cart-customer-phone" placeholder="Phone Number (e.g. 94425 XXXXX)" class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3 py-2 text-white focus:outline-none focus:ring-1 focus:ring-amber-400">
+        <input type="text" id="cart-customer-address" placeholder="Delivery Town / District (e.g. Kangeyam)" class="w-full bg-slate-900 border border-blue-900 rounded-xl px-3 py-2 text-white focus:outline-none focus:ring-1 focus:ring-amber-400">
+      </div>
+
+      <!-- Checkout WhatsApp Button -->
+      <button onclick="sendCartToWhatsApp()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider transition shadow-xl flex items-center justify-center gap-2 cursor-pointer">
+        <i data-lucide="send" class="w-4 h-4"></i>
+        <span>Send Complete Order on WhatsApp</span>
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ======================================================================
+       7. PRODUCT QUICK VIEW MODAL
+       ====================================================================== -->
+  <div id="quickview-modal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-[#07162c] border border-amber-400/40 rounded-3xl p-6 max-w-xl w-full shadow-2xl relative text-white">
+      <button onclick="closeQuickViewModal()" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-white rounded-xl hover:bg-slate-900 transition cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="quickview-content"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       8. CANCEL INQUIRY MODAL
+       ====================================================================== -->
+  <div id="cancel-confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-rose-700/80 rounded-3xl p-6 max-w-sm w-full shadow-2xl text-center space-y-4">
+      <div class="w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center mx-auto text-xl">
+        <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+      </div>
+      <div>
+        <h4 class="text-base font-black text-white">Cancel Inquiry?</h4>
+        <p class="text-xs text-slate-400 mt-1">
+          Are you sure you want to clear and cancel this inquiry form?
+        </p>
+      </div>
+      <div class="flex gap-2.5 pt-2">
+        <button onclick="closeCancelConfirmModal()" class="w-1/2 py-2.5 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs hover:bg-slate-700 transition cursor-pointer">
+          Keep Editing
+        </button>
+        <button onclick="confirmCancelFooterInquiry()" class="w-1/2 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs transition shadow-md cursor-pointer">
+          Yes, Cancel
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       9. FLOATING OFFICIAL WHATSAPP ORDER BUTTON
+       ====================================================================== -->
+  <a id="floating-wa-btn" href="https://wa.me/919442524147?text=Hello%20RKG%20Suyambu!%20I%20am%20visiting%20your%20website%20and%20need%20product%20details."
+     target="_blank"
+     class="company-wa-link fixed bottom-6 right-6 z-40 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-black text-xs shadow-2xl hover:shadow-[#25D366]/50 transition flex items-center gap-2.5 cursor-pointer transform hover:scale-105">
+    <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741 1.014 1.01-3.649-.235-.374a9.86 9.86 0 01-1.51-5.26c0-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.887-9.889 9.887m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662a11.835 11.835 0 005.709 1.472h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+    </svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- ======================================================================
+       10. FOOTER
+       ====================================================================== -->
+  <footer class="bg-slate-950 border-t border-blue-900/60 py-10 text-center text-xs text-slate-400 space-y-3">
+    <div class="font-cinzel font-bold text-slate-300 text-sm tracking-wide">RKG SUYAMBU CATTLE FEED &amp; AGRO PRODUCTS</div>
+    <div class="text-slate-400">Direct Agro-Manufacturing Mill &bull; Wood-Pressed Vaagai Oil Expellers &bull; Grain Cleaning</div>
+    <div>GSTIN: <span id="footer-gstin" class="font-mono text-amber-400 font-bold">33AAAAA9999Z1M8</span> &bull; FSSAI: <span id="footer-fssai" class="font-mono text-blue-400 font-bold">12424005000124</span></div>
+    
+    <div class="flex items-center justify-center gap-5 text-xs font-semibold text-blue-300 pt-1">
+      <a href="https://www.google.com/maps/search/?api=1&query=11.1085,77.3411" target="_blank" class="hover:text-amber-400 transition flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+          <path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7.13 11.53 7.43 11.8a.75.75 0 001.14 0c.3-.27 7.43-6.55 7.43-11.8 0-4.42-3.58-8-8-8zm0 11.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"/>
+        </svg>
+        <span>Google Maps</span>
+      </a>
+      <span>&bull;</span>
+      <a href="https://www.instagram.com/rkgsuyambu/" target="_blank" class="hover:text-amber-400 transition flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        <span>Instagram</span>
+      </a>
+      <span>&bull;</span>
+      <a id="footer-wa-btn" href="https://api.whatsapp.com/send?phone=919442524147&text=Hello%20RKG%20Suyambu%20Team" target="_blank" class="company-wa-link hover:text-amber-400 transition flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741 1.014 1.01-3.649-.235-.374a9.86 9.86 0 01-1.51-5.26c0-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.887-9.889 9.887m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662a11.835 11.835 0 005.709 1.472h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+
+    <div class="text-[11px] text-slate-600 pt-2">&copy; 2026 RKG Suyambu. All Rights Reserved. Synchronized with Google Cloud Firebase Database.</div>
+  </footer>
+
+  <!-- Google Firebase SDK (Compat Version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+  <script src="website.js"></script>
+</body>
+</html>
